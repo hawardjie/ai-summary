@@ -1,0 +1,46 @@
+# AI-Summary Requirements
+# https://github.com/hawardjie/ai-summary
+#
+# Install with: pip install -r requirements.txt
+#
+# For NVIDIA GPU acceleration (Windows/Linux):
+#   pip install -r requirements.txt
+#   pip install nvidia-cublas-cu12 nvidia-cudnn-cu12
+#
+# Or install faster-whisper with CUDA support:
+#   pip install faster-whisper[cuda]
+
+# Core Dependencies
+# -----------------
+
+# Whisper speech recognition (optimized implementation)
+# https://github.com/SYSTRAN/faster-whisper
+faster-whisper>=1.0.0
+
+# Template engine for Markdown output
+# https://jinja.palletsprojects.com/
+Jinja2>=3.1.0
+
+# HTTP library for Ollama API communication
+# https://requests.readthedocs.io/
+requests>=2.31.0
+
+# URL-friendly filename generation
+# https://github.com/un33k/python-slugify
+python-slugify>=8.0.0
+
+# Optional Dependencies
+# ---------------------
+# Uncomment if needed
+
+# For CUDA GPU acceleration (NVIDIA GPUs)
+# nvidia-cublas-cu12>=12.1.0
+# nvidia-cudnn-cu12>=9.1.0
+
+# Development Dependencies
+# ------------------------
+# Uncomment for development
+
+# pytest>=7.0.0
+# black>=23.0.0
+# flake8>=6.0.0
