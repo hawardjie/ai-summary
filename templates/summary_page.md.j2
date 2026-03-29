@@ -1,0 +1,30 @@
+# {{ title }}
+
+- URL: {{ url }}
+- Channel: {{ channel }}
+- Video ID: {{ video_id }}
+
+## Executive Summary
+
+{{ summary }}
+
+## Key Takeaways
+
+{% for item in takeaways %}
+- {{ item }}
+{% endfor %}
+
+## Chapter Breakdown
+
+{% for ch in chapters %}
+### [{{ ch.start }} - {{ ch.end }}] {{ ch.title }}
+{{ ch.summary }}
+
+{% endfor %}
+
+## Clean Transcript
+
+{% for seg in transcript %}
+- [{{ "%.1f"|format(seg.start) }} - {{ "%.1f"|format(seg.end) }}] {{ seg.text }}
+{% endfor %}
+

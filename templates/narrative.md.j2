@@ -1,0 +1,40 @@
+# {{ title }} - {{ labels.narrative_title }}
+
+- URL: {{ url }}
+- Channel: {{ channel }}
+- Video ID: {{ video_id }}
+
+---
+
+## {{ labels.overview }}
+
+{{ executive_summary }}
+
+---
+
+## {{ labels.content_narrative }}
+
+{{ narrative }}
+
+---
+
+## {{ labels.key_takeaways }}
+
+{% for item in takeaways %}
+- {{ item }}
+{% endfor %}
+
+---
+
+## {{ labels.chapter_summary }}
+
+{% for ch in chapters %}
+### {{ ch.title }} ({{ ch.start }} - {{ ch.end }})
+
+{{ ch.summary }}
+
+{% endfor %}
+
+---
+
+*{{ labels.generated_note }} {{ date }}.*

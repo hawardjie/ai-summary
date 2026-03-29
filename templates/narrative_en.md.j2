@@ -1,0 +1,40 @@
+# {{ title }} - Narrative
+
+- URL: {{ url }}
+- Channel: {{ channel }}
+- Video ID: {{ video_id }}
+
+---
+
+## Overview
+
+{{ executive_summary }}
+
+---
+
+## Narrative
+
+{{ narrative }}
+
+---
+
+## Key Takeaways
+
+{% for item in takeaways %}
+- {{ item }}
+{% endfor %}
+
+---
+
+## Chapter Summary
+
+{% for ch in chapters %}
+### {{ ch.title }} ({{ ch.start }} - {{ ch.end }})
+
+{{ ch.summary }}
+
+{% endfor %}
+
+---
+
+*This narrative was generated from content published on {{ date }}.*

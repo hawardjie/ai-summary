@@ -1,0 +1,40 @@
+# {{ title }} - 讲道叙事
+
+- 链接: {{ url }}
+- 频道: {{ channel }}
+- 视频ID: {{ video_id }}
+
+---
+
+## 概述
+
+{{ executive_summary }}
+
+---
+
+## 讲道叙事
+
+{{ narrative }}
+
+---
+
+## 要点总结
+
+{% for item in takeaways %}
+- {{ item }}
+{% endfor %}
+
+---
+
+## 章节概要
+
+{% for ch in chapters %}
+### {{ ch.title }} ({{ ch.start }} - {{ ch.end }})
+
+{{ ch.summary }}
+
+{% endfor %}
+
+---
+
+*本叙事基于{{ date }}的讲道内容生成。*
